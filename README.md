@@ -106,3 +106,7 @@ The goal is building systems that continue operating reliably as scale, traffic,
 ## Disclaimer
 
 Examples are intentionally simplified and generalized for architectural discussion and educational purposes.
+
+## Scalable API Reference Architecture
+
+![Scalable API Architecture](ascalable_api_architecture.png)
